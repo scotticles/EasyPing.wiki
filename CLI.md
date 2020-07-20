@@ -1,0 +1,8 @@
+You can access this by `carton exec ./easyping.pl --help`
+```
+======== COMMANDS ========
+-g --group <group>          picks the group to run
+-n --nobanner               removes the banner
+-c --cron                   used for cron mode (removes banner and start,stop execution times
+-h --host <add|remove|list> manage hosts
+```
