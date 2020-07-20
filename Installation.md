@@ -1,4 +1,3 @@
-### Installation:
 To install extract the release with tar xvzf EasyPing_0.1.tar.gz or git clone
 `git clone https://github.com/scotticles/EasyPing.git`
 
@@ -9,3 +8,21 @@ To install extract the release with tar xvzf EasyPing_0.1.tar.gz or git clone
 * `carton install --deployment` <-- run this after updating from git
 
 ![alt text](https://github.com/scotticles/EasyPing/raw/master/screenshots/screenshot-1.png "Carton Install")
+
+### Set up
+
+* `cp easyping-example.conf easyping.conf`
+* `cp db/hosts-example.csv db/hosts.csv`
+* edit the easyping.conf and adjust the following fields
+
+| Field                  | Description   |
+| ---------------        |---------------|
+| retry_attempts         | How many attempts before moving on to the next host   |
+| retry_wait             | How many seconds to sleep before each retry attempt   |
+| max_workers            | How many parallel workers do you want? (start with 3) |
+| [SMTP] server_address  | 192.168.1.10                                          |
+| [SMTP] server_port     | 25,587                                                | 
+| [SMTP] server_type     | plain,tls (google is tls)                             | 
+| [SMTP] server_username | required if using tls                                 |
+| [SMTP] server_password | required if using tls                                 |
+| [SMTP] from_address    | The email used for the from address                   |
