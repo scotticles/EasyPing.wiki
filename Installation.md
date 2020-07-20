@@ -26,3 +26,13 @@ To install extract the release with tar xvzf EasyPing_0.1.tar.gz or git clone
 | [SMTP] server_username | required if using tls                                 |
 | [SMTP] server_password | required if using tls                                 |
 | [SMTP] from_address    | The email used for the from address                   |
+
+Once the config and hosts have been created you can run the script with the following command:
+* edit easyping.cron.sh to match the paths
+* `sudo chmod +x easyping.cron.sh` make it executable
+* `carton exec /path/to/easyping.pl` this needs to be the full path
+
+
+![alt text](https://github.com/scotticles/EasyPing/raw/master/screenshots/screenshot.png "Run Screenshot")
+
+This should output SUCCESS, FAIL or RECOVERED.
