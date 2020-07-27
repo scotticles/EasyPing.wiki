@@ -1,3 +1,10 @@
+# Requirements:
+* Linux
+* Perl 5.10+
+* (optional) SMTP Server (Does not do user/pass or TLS/SSL at this time)
+* (optional) Pushover
+
+# Installation:
 To install extract the release with tar xvzf EasyPing_0.1.tar.gz or git clone
 `git clone https://github.com/scotticles/EasyPing.git`
 
@@ -30,7 +37,12 @@ To install extract the release with tar xvzf EasyPing_0.1.tar.gz or git clone
 Once the config and hosts have been created you can run the script with the following command:
 * edit easyping.cron.sh to match the paths
 * `sudo chmod +x easyping.cron.sh` make it executable
-* `carton exec /path/to/easyping.pl` this needs to be the full path
+
+To run it cron
+* `carton exec /path/to/easyping.cron.sh` this needs to be the full path
+
+To run it manual
+* `carton exec /path/to/easyping.pl --help`
 
 
 ![alt text](https://github.com/scotticles/EasyPing/raw/master/screenshots/screenshot.png "Run Screenshot")
