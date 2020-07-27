@@ -2,7 +2,7 @@
 
 **Why?**
 
-I implemented this piece because I found find it useful to run cron jobs that need to do things and then alert me if they fail. I currently use Jenkins for this but could I remove the overhead and just use EasyPing with cron? Yes!
+I implemented this feature because I found find it useful to run cron jobs that need to do things and then alert me if they fail. I currently use Jenkins for this but could I remove the overhead and just use EasyPing with cron? Yes!, Jenkins is sweet but its does more then what I need.
 
 **Hosts.csv**
 
