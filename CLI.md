@@ -1,6 +1,8 @@
 # Command line options
 
-YES IT HAS A CLI! The add is a little clunky but it works.
+**YES IT HAS A CLI!**
+
+The `--host add` is a little clunky but it works.
 
 You can access this by `carton exec ./easyping.pl --help`
 ```
