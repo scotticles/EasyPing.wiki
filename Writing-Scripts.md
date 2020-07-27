@@ -6,7 +6,7 @@ I implemented this feature because I found find it useful to run cron jobs that 
 
 **Hosts.csv**
 
-When adding in a script into the hosts csv file, it needs to be the full path or a relative path so `scripts/myscript.pl` with scripts being in the easyping folder or `perl /path/to/script.pl`.
+When adding in a script into the hosts csv file, it needs to be the full path or a relative path so `perl scripts/myscript.pl` with scripts being in the easyping folder example: `/opt/easyping/scripts/myscript.pl` or `perl /path/to/script.pl` such as `perl /home/user/scripts/myscript.pl`.
 
 **Exit Codes:**
 
