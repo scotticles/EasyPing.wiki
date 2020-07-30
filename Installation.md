@@ -12,6 +12,7 @@ To install extract the release with tar xvzf EasyPing_0.1.tar.gz or git clone
 * `sudo apt-get install libdev-ssl` or `libssl-dev` depending on distribution
 * `sudo apt-get install zlib1g-dev` or a variant of that
 * `sudo apt-get install carton`
+* `sudo apt-get install build-essential` or make gcc should be good enough
 * `carton install --deployment` <-- run this after updating from git
 
 ![alt text](https://github.com/scotticles/EasyPing/raw/master/screenshots/screenshot-1.png "Carton Install")
