@@ -34,6 +34,8 @@ To install extract the release with tar xvzf EasyPing_0.1.tar.gz or git clone
 | [SMTP] server_password | required if using tls                                 |
 | [SMTP] from_address    | The email used for the from address                   |
 
+See Adding hosts
+
 Once the config and hosts have been created you can run the script with the following command:
 * edit easyping.cron.sh to match the paths
 * `sudo chmod +x easyping.cron.sh` make it executable
