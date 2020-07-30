@@ -45,7 +45,7 @@ Once the config and hosts have been created you can run the script with the foll
 
 **To run it cron**
 * `carton exec '/path/to/easyping.cron.sh'` this needs to be the full path
-* `carton exec ./easyping.cron.sh
+* `carton exec ./easyping.cron.sh`
 
 **To run it manual**
 * `carton exec '/path/to/easyping.pl' --help`
