@@ -44,6 +44,8 @@ Once the config and hosts have been created you can run the script with the foll
 * `sudo chmod +x easyping.pl` make it executable
 
 **To run it cron**
+You first need to edit the easyping.cron.sh and update the two paths at the top of the file.
+
 * `carton exec '/path/to/easyping.cron.sh'` this needs to be the full path
 * `carton exec ./easyping.cron.sh`
 
