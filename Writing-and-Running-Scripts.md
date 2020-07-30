@@ -1,4 +1,4 @@
-# Writing Scripts
+# Writing and Running Scripts
 
 **Why?**
 
