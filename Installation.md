@@ -41,12 +41,13 @@ See [Adding Hosts](https://github.com/scotticles/EasyPing/wiki/Adding-hosts)
 Once the config and hosts have been created you can run the script with the following command:
 * edit easyping.cron.sh to match the paths
 * `sudo chmod +x easyping.cron.sh` make it executable
+* `sudo chmod +x easyping.pl` make it executable
 
 **To run it cron**
-* `carton exec /path/to/easyping.cron.sh` this needs to be the full path
+* `carton exec '/path/to/easyping.cron.sh'` this needs to be the full path
 
 **To run it manual**
-* `carton exec /path/to/easyping.pl --help`
+* `carton exec '/path/to/easyping.pl' --help`
 
 
 ![alt text](https://github.com/scotticles/EasyPing/raw/master/screenshots/screenshot.png "Run Screenshot")
