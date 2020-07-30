@@ -28,6 +28,7 @@ To install extract the release with tar xvzf EasyPing_0.1.tar.gz or git clone
 | retry_attempts         | How many attempts before moving on to the next host   |
 | retry_wait             | How many seconds to sleep before each retry attempt   |
 | max_workers            | How many parallel workers do you want? (start with 3) |
+
 | [SMTP] server_address  | 192.168.1.10                                          |
 | [SMTP] server_port     | 25,587                                                | 
 | [SMTP] server_type     | plain,tls (google is tls)                             | 
