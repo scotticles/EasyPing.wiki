@@ -2,8 +2,8 @@
 
 You have two options, you can edit the csv or you can use the CLI. See the CLI section below.
 
-* edit the db/hosts.csv and add in the hosts and for email you can do one email address or multiple
-by "foo@bar.com,foo2@bar.com" 
+* edit the db/hosts.csv and add in the hosts and for email, pushover, webhooks you can do a single or multiple
+by "foo@bar.com,foo2@bar.com", make sure the comma is between and wrap the whole thing in quotes. 
 ** Do not put spaces, and you must wrap in quotes. **
 
 
@@ -18,3 +18,7 @@ by "foo@bar.com,foo2@bar.com"
 | type_check | ping, web, script                       |
 | email      | the email to send the notifications to "foo@bar.com" or "foo@bar.com,foo2@bar.com"|
 | pushover   | the field needs to have the "token:user" and for multiple, "token:user,token:user", example  "23dfe234fds:23423d2f23" |
+| webhooks   | the field needs slack:https... or gchat:https..., it can do multiple "slack:https://...,gchat:https://..." |
+
+Web Hooks:
+* [Google Chat](https://developers.google.com/hangouts/chat/how-tos/webhooks)
