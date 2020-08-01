@@ -15,6 +15,6 @@ by "foo@bar.com,foo2@bar.com"
 | name       | Name of the host                                                                  |
 | hosts      | IP Address of the host, website, or script to run                                 |
 | status     | up,down, set it to up                                                             |
-| type_check | ping, potential for other type of checks in future versions                       |
+| type_check | ping, web, script                       |
 | email      | the email to send the notifications to "foo@bar.com" or "foo@bar.com,foo2@bar.com"|
 | pushover   | the field needs to have the "token:user" and for multiple, "token:user,token:user", example  "23dfe234fds:23423d2f23" |
