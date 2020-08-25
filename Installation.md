@@ -39,9 +39,11 @@ To install extract the release with tar xvzf EasyPing_0.1.tar.gz or git clone
 See [Adding Hosts](https://github.com/scotticles/EasyPing/wiki/Adding-hosts)
 
 Once the config and hosts have been created you can run the script with the following command:
-* edit easyping.cron.sh to match the paths
+* **edit easyping.cron.sh** to match the paths
+* **edit easyping.sh** to match the paths
 * `sudo chmod +x easyping.cron.sh` make it executable
 * `sudo chmod +x easyping.pl` make it executable
+* `sudo chmod +x easyping.sh` make it executable
 
 **To run it cron**
 
@@ -51,6 +53,7 @@ You first need to edit the easyping.cron.sh and update the two paths at the top 
 * `carton exec ./easyping.cron.sh`
 
 **To run it manual**
+* `./easyping.sh --help`
 * `carton exec '/path/to/easyping.pl' --help`
 * `carton exec ./easyping.pl`
 
