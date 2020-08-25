@@ -53,7 +53,7 @@ You first need to edit the easyping.cron.sh and update the two paths at the top 
 * `carton exec ./easyping.cron.sh`
 
 **To run it manual**
-* `./easyping.sh --help`
+* `/path/to/easyping.sh --help or ./easyping.sh --help` <--recommended method
 * `carton exec '/path/to/easyping.pl' --help`
 * `carton exec ./easyping.pl`
 
