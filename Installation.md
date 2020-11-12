@@ -2,7 +2,8 @@
 * Linux
 * Perl 5.10+
 * (optional) SMTP Server (Does not do user/pass or TLS/SSL at this time)
-* (optional) Pushover
+* (optional) Pushover, Slack, Discord, Google Chat
+* (optional) Docker/Podman <--if you want to use this, go to the Container page. 
 
 # Installation:
 To install extract the release with tar xvzf EasyPing_0.1.tar.gz or git clone
