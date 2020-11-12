@@ -1,4 +1,4 @@
-# Container / Docker
+# Docker Installation
 
 You can pull a image from dockerhub and set up EasyPing with a few changes. You lose some ability such as scripts that use more then just bash, lets say you wanted Python and Python libraries...don't use the provided container. git pull the EasyPing repository, edit the Dockerfile and add in what you need for your scripts to run and then use that to build your image.
 
