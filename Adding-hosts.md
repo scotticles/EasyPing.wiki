@@ -18,8 +18,10 @@ by "foo@bar.com,foo2@bar.com", make sure the comma is between and wrap the whole
 | type_check | ping, web, script                       |
 | email      | the email to send the notifications to "foo@bar.com" or "foo@bar.com,foo2@bar.com"|
 | pushover   | the field needs to have the "token:user" and for multiple, "token:user,token:user", example  "23dfe234fds:23423d2f23" |
-| webhook   | the field needs slack:https... or gchat:https..., it can do multiple "slack:https://...,gchat:https://..." |
+| webhook   | the field needs slack:https... or gchat:https..., it can do multiple "slack:https://...,gchat:https://...,discord:https://" |
 
 Web Hooks:
 * [How to Google Chat](https://developers.google.com/hangouts/chat/how-tos/webhooks)
 * [How to Slack]()
+* [How to Discord]()
+
