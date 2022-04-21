@@ -15,6 +15,7 @@ To install extract the release with tar xvzf EasyPing_0.1.tar.gz or git clone
 * `sudo apt-get install carton`
 * `sudo apt-get install build-essential` or make gcc should be good enough
 * `carton install --deployment` <-- run this after updating from git
+* if `carton install --deployment` had any errors, try `carton install` and then run `carton install --deployment`
 
 ![alt text](https://github.com/scotticles/EasyPing/raw/master/screenshots/screenshot-1.png "Carton Install")
 
