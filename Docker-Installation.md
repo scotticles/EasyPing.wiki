@@ -11,3 +11,5 @@ To run it,
 If you want to specify groups that are in your hosts.csv do something like this:
 
 `docker run -it -v ~/path/to/data:/easyping/data --name easyping-groupname scottscreations/easyping groupname`
+
+You can then run `docker start -i easyping` or name of container and it will start the check. You can cron this to run whenever you want.
