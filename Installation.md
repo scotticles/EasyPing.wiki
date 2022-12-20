@@ -36,6 +36,7 @@ To install extract the release with tar xvzf EasyPing_0.1.tar.gz or git clone
 | [SMTP] server_type     | plain,tls (google is tls)                             | 
 | [SMTP] server_username | required if using tls                                 |
 | [SMTP] server_password | required if using tls                                 |
+| [SMTP[ server_domain   | required                                              |
 | [SMTP] from_address    | The email used for the from address                   |
 
 See [Adding Hosts](https://github.com/scotticles/EasyPing/wiki/Adding-hosts)
